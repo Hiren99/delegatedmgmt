@@ -1,0 +1,435 @@
+/* ========================= 
+    Responsive
+========================== */
+@media (min-width: 992px) {
+    .logo-icon {
+        display: none;
+    }
+}
+
+@media only screen and (min-width: 992px) and (max-width: 1199px) {}
+
+@media (max-width: 991px) {}
+
+@media only screen and (min-width: 768px) and (max-width: 991px) {}
+
+@media only screen and (min-width: 640px) and (max-width: 767px) {}
+
+@media (max-width: 1024px) {
+    .header .container {
+        padding: 0 15px;
+    }
+
+    .nav {
+        display: none;
+    }
+
+    .mobile-menu-toggle {
+        display: flex;
+    }
+
+    .logo-info {
+        display: none;
+    }
+
+    .footer-title {
+        font-size: 12px;
+    }
+
+    .footer-description {
+        font-size: 10px;
+    }
+
+    .footer-description br {
+        display: none;
+    }
+
+    .statistics {
+        gap: 80px;
+    }
+
+    .why-choose-us-title {
+        font-size: 3.5rem;
+        letter-spacing: 6px;
+    }
+
+    .stat-number {
+        font-size: 4rem;
+    }
+
+    .brand-partnerships {
+        flex-direction: column;
+        min-height: auto;
+    }
+
+    .brand-slider-container {
+        min-height: 60vh;
+        padding: 40px 20px;
+    }
+
+    .partnerships-content {
+        padding: 40px 20px;
+    }
+
+    .partnerships-title {
+        font-size: 3rem;
+        letter-spacing: 4px;
+    }
+
+    .section-title {
+        font-size: 3rem;
+        letter-spacing: 4px;
+    }
+
+    .split-cards {
+        gap: 30px;
+    }
+
+    .need-card {
+        height: 450px;
+    }
+
+    .card-title {
+        font-size: 2.2rem;
+        letter-spacing: 2px;
+    }
+
+    .niches-layout {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+
+    .niches-intro {
+        text-align: center;
+        padding-top: 0;
+    }
+
+    .niches-description {
+        max-width: 100%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .niche-title {
+        font-size: 3rem;
+        letter-spacing: 3px;
+    }
+
+    .footer-columns {
+        flex-direction: column;
+        gap: 25px;
+        text-align: center;
+    }
+
+    .footer-column {
+        width: 100%;
+    }
+
+    .logo-column {
+        justify-content: center;
+    }
+
+    .work-column {
+        text-align: center;
+    }
+
+    .work-buttons {
+        align-items: center;
+    }
+
+    .social-links {
+        gap: 15px;
+    }
+
+    .social-link {
+        width: 35px;
+        height: 35px;
+        font-size: 16px;
+    }
+
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    .header {
+        padding: 15px 0;
+    }
+
+    .main {
+        margin-top: 80px;
+    }
+
+    .cta-button {
+        padding: 10px 20px;
+        font-size: 10px;
+    }
+
+    .why-choose-us-content {
+        padding: 40px 20px;
+    }
+
+    .why-choose-us-title {
+        font-size: 2.5rem;
+        letter-spacing: 4px;
+    }
+
+    .why-choose-us-description {
+        font-size: 1rem;
+    }
+
+    .statistics {
+        flex-direction: column;
+        gap: 40px;
+        margin-bottom: 40px;
+    }
+
+    .stat-number {
+        font-size: 3rem;
+    }
+
+    .stat-label {
+        font-size: 0.8rem;
+    }
+
+    .action-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .action-btn {
+        width: 200px;
+        padding: 12px 30px;
+        font-size: 0.8rem;
+    }
+
+    .brand-slide {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(6, 1fr);
+        gap: 20px;
+    }
+
+    .brand-logo {
+        font-size: 1.4rem;
+    }
+
+    .brand-logo.circle {
+        width: 100px;
+        height: 100px;
+        font-size: 1.2rem;
+    }
+
+    .partnerships-title {
+        font-size: 2.5rem;
+        letter-spacing: 3px;
+    }
+
+    .partnerships-description {
+        font-size: 1rem;
+    }
+
+    .slider-controls {
+        bottom: 20px;
+    }
+
+    .slider-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+    }
+
+    .what-do-you-need {
+        padding: 80px 0;
+    }
+
+    .section-header {
+        margin-bottom: 60px;
+    }
+
+    .section-title {
+        font-size: 2.5rem;
+        letter-spacing: 3px;
+    }
+
+    .section-description {
+        font-size: 1.1rem;
+        padding: 0 20px;
+    }
+
+    .split-cards {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 0 20px;
+    }
+
+    .need-card {
+        height: 400px;
+    }
+
+    .card-overlay {
+        padding: 40px 30px;
+    }
+
+    .card-title {
+        font-size: 2rem;
+        letter-spacing: 2px;
+        margin-bottom: 25px;
+    }
+
+    .card-button {
+        padding: 12px 35px;
+        font-size: 1rem;
+    }
+
+    .creator-niches {
+        margin: 0 15px;
+        padding: 80px 0;
+        border-radius: 20px;
+    }
+
+    .niches-layout {
+        gap: 50px;
+    }
+
+    .niches-categories {
+        gap: 35px;
+    }
+
+    .niche-title {
+        font-size: 2.5rem;
+        letter-spacing: 2px;
+    }
+
+    .niches-description {
+        font-size: 1rem;
+    }
+
+    .work-brands-btn {
+        padding: 12px 30px;
+        font-size: 0.9rem;
+    }
+
+}
+
+@media (max-width: 767px) {}
+
+@media (max-width: 639px) {
+    .form-box {
+        padding: 2rem 1rem;
+    }
+
+    .row {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .why-choose-us-title {
+        font-size: 2rem;
+        letter-spacing: 2px;
+    }
+
+    .why-choose-us-description {
+        font-size: 0.9rem;
+    }
+
+    .stat-number {
+        font-size: 2.5rem;
+    }
+
+    .stat-label {
+        font-size: 0.7rem;
+    }
+
+    .action-btn {
+        width: 180px;
+        padding: 10px 25px;
+    }
+
+    .brand-slider-container {
+        padding: 30px 15px;
+    }
+
+    .partnerships-content {
+        padding: 30px 15px;
+    }
+
+    .partnerships-title {
+        font-size: 2rem;
+        letter-spacing: 2px;
+    }
+
+    .partnerships-info {
+        text-align: center;
+    }
+
+    .partnerships-underline {
+        margin: 0 auto 30px;
+    }
+
+    .section-title {
+        font-size: 2rem;
+        letter-spacing: 2px;
+    }
+
+    .section-description {
+        font-size: 1rem;
+    }
+
+    .need-card {
+        height: 350px;
+    }
+
+    .card-overlay {
+        padding: 30px 20px;
+    }
+
+    .card-title {
+        font-size: 1.8rem;
+        letter-spacing: 1px;
+        margin-bottom: 20px;
+    }
+
+    .card-button {
+        padding: 10px 30px;
+        font-size: 0.9rem;
+    }
+
+    .creator-niches {
+        margin: 0 10px;
+        padding: 60px 0;
+        border-radius: 15px;
+    }
+
+    .niches-categories {
+        gap: 30px;
+    }
+
+    .niche-title {
+        font-size: 2rem;
+        letter-spacing: 1px;
+    }
+
+    .niche-line {
+        height: 2px;
+    }
+
+    .niches-label {
+        font-size: 1rem;
+    }
+
+    .niches-description {
+        font-size: 0.9rem;
+        line-height: 1.6;
+    }
+
+    .work-brands-btn {
+        padding: 10px 25px;
+        font-size: 0.8rem;
+    }
+
+}
