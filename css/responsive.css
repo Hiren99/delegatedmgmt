@@ -5,11 +5,14 @@
     .logo-icon {
         display: none;
     }
+    .hp-silder .showlogo {margin-bottom: 2rem;}
 }
 
 @media only screen and (min-width: 992px) and (max-width: 1199px) {}
 
-@media (max-width: 991px) {}
+@media (max-width: 991px) {
+    .hp-silder .showlogo {margin-bottom: 1rem;}
+}
 
 @media only screen and (min-width: 768px) and (max-width: 991px) {}
 
@@ -146,7 +149,13 @@
         height: 35px;
         font-size: 16px;
     }
-
+    .nav-link:hover,
+    .nav-link.active {
+    opacity: 1;
+    color: #000;
+    }
+    .nav-link {color: #000;}
+    .nav-link.active::after {background-color: var(--dark);}
 }
 
 @media (max-width: 768px) {
@@ -159,7 +168,7 @@
     }
 
     .main {
-        margin-top: 80px;
+        margin-top: 65px;
     }
 
     .cta-button {
@@ -311,10 +320,13 @@
         padding: 12px 30px;
         font-size: 0.9rem;
     }
+    .hp-silder .showlogo .slider-logo {width: 100px;}
 
 }
 
-@media (max-width: 767px) {}
+@media (max-width: 767px) {
+    
+}
 
 @media (max-width: 639px) {
     .form-box {
@@ -431,5 +443,7 @@
         padding: 10px 25px;
         font-size: 0.8rem;
     }
+    .hp-silder .montserrat {font-size: 16px;}
+    .hp-silder .playfairdisplay {font-size: 18px;}
 
 }

@@ -33,13 +33,13 @@ document.addEventListener("DOMContentLoaded", () => {
   window.addEventListener("scroll", () => {
     const scrollTop = window.pageYOffset || document.documentElement.scrollTop
 
-    if (scrollTop > lastScrollTop) {
-      // Scrolling down
-      header.style.transform = "translateY(-100%)"
-    } else {
-      // Scrolling up
-      header.style.transform = "translateY(0)"
-    }
+    // if (scrollTop > lastScrollTop) {
+    //   // Scrolling down
+    //   header.style.transform = "translateY(-100%)"
+    // } else {
+    //   // Scrolling up
+    //   header.style.transform = "translateY(0)"
+    // }
 
     lastScrollTop = scrollTop
   })
@@ -49,7 +49,15 @@ document.addEventListener("DOMContentLoaded", () => {
 
   initializeBrandSlider()
 })
-
+/* --- scroll header ---- */
+    window.addEventListener("scroll", function () {
+        const header = document.querySelector(".header");
+        if (window.scrollY > 0) {
+            header.classList.add("scrolled");
+        } else {
+            header.classList.remove("scrolled");
+        }
+    });
 let currentSlide = 0
 const brandSlides = [
   [
@@ -125,10 +133,10 @@ style.textContent = `
     @media (max-width: 768px) {
         .nav {
             position: fixed;
-            top: 90px;
+            top: 71px;
             left: 0;
             right: 0;
-            background-color: rgba(168, 168, 168, 0.98);
+            background-color: #fff;
             backdrop-filter: blur(10px);
             padding: 20px;
             transform: translateY(-100%);
@@ -146,6 +154,7 @@ style.textContent = `
             flex-direction: column;
             gap: 20px;
             align-items: center;
+            padding: 0;
         }
         
         .mobile-menu-toggle.active span:nth-child(1) {
